@@ -2,7 +2,7 @@ class BeeperWhatsappUrl < Formula
   desc "Open wa.me WhatsApp links in Beeper Desktop"
   homepage "https://github.com/cmolina/beeper-whatsapp-url"
   url "https://github.com/cmolina/beeper-whatsapp-url/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "a150aacb241d8080e02d4870bf90f1269e58c1fae6ce6323d7d63a96a3703311"
   license "MIT"
 
   depends_on "node" => "22.6.0"
@@ -11,7 +11,7 @@ class BeeperWhatsappUrl < Formula
     libexec.install Dir["src", "package.json", "tsconfig.json"]
     (bin/"beeper-whatsapp-url").write <<~EOS
       #!/usr/bin/env bash
-      exec "#{Formula["node"].opt_bin}/node" --experimental-strip-types "#{libexec}/src/server.ts" "$@"
+      exec "#{formula_opt_bin("node")}/node" --experimental-strip-types "#{libexec}/src/server.ts" "$@"
     EOS
   end
 
