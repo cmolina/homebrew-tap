@@ -2,10 +2,10 @@ class BeeperWhatsappUrl < Formula
   desc "Open wa.me WhatsApp links in Beeper Desktop"
   homepage "https://github.com/cmolina/beeper-whatsapp-url"
   url "https://github.com/cmolina/beeper-whatsapp-url/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "a150aacb241d8080e02d4870bf90f1269e58c1fae6ce6323d7d63a96a3703311"
+  sha256 "1d3febd8e8e4606eb832eeb8ae4905601e625fe5f1694a61839bb4b0688e1ffa"
   license "MIT"
 
-  depends_on "node" => "22.6.0"
+  depends_on "node"
 
   def install
     libexec.install Dir["src", "package.json", "tsconfig.json"]
