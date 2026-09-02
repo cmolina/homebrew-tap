@@ -1,8 +1,8 @@
 class BeeperWhatsappUrl < Formula
   desc "Open wa.me WhatsApp links in Beeper Desktop"
   homepage "https://github.com/cmolina/beeper-whatsapp-url"
-  url "https://github.com/cmolina/beeper-whatsapp-url/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1d3febd8e8e4606eb832eeb8ae4905601e625fe5f1694a61839bb4b0688e1ffa"
+  url "https://github.com/cmolina/beeper-whatsapp-url/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "a314fdbe8bb9fc2370c4e8abc616354bfeaa258bed6d8ec57f60763b0b0e1758"
   license "MIT"
 
   depends_on "node"
